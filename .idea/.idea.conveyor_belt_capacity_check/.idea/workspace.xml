@@ -23,6 +23,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/manochacho/conveyor_belt_capacity_check.git",
+    "accountId": "47bcba0d-fbfa-40f2-a906-8564b2411a70"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7
 }]]></component>
@@ -77,8 +83,17 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1756734477888</updated>
-      <workItem from="1756734478276" duration="874000" />
+      <workItem from="1756734478276" duration="1176000" />
     </task>
+    <task id="LOCAL-00001" summary="capacity check">
+      <option name="closed" value="true" />
+      <created>1756735701224</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1756735701224</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -87,6 +102,8 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="capacity check" />
+    <option name="LAST_COMMIT_MESSAGE" value="capacity check" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
